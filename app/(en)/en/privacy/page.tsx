@@ -192,7 +192,7 @@ export default function PrivacyPage() {
               <tr className="border-b border-gray-200">
                 <td className="p-2">Server access records (collected automatically)</td>
                 <td className="p-2">The connecting IP address when the app sends a request to the Team&rsquo;s server, the requested API path and query conditions (list size, reference time, and type values), the response code, the processing time, and the request time. Request bodies are not recorded, so photos, running record figures, and location are not included</td>
-                <td className="p-2">Recorded automatically by the front of the server (the load balancer) when the app sends a request, and kept on the Team&rsquo;s server (in Korea, Article 3)</td>
+                <td className="p-2">Recorded automatically by the web server at the front of the server when the app sends a request, and kept on the Team&rsquo;s server (in Korea, Article 3)</td>
               </tr>
               <tr className="border-b border-gray-200">
                 <td className="p-2">Ad attribution information (collected automatically)</td>
@@ -411,9 +411,9 @@ export default function PrivacyPage() {
             <tbody>
               <tr className="border-b border-gray-200">
                 <td className="p-2">
-                  Amazon Web Services, Inc.
+                  Google LLC (Google Cloud)
                   <br />
-                  <a className="underline" href="https://aws.amazon.com/privacy">aws.amazon.com/privacy</a>
+                  <a className="underline" href="https://cloud.google.com/terms/cloud-privacy-notice">cloud.google.com/terms/cloud-privacy-notice</a>
                 </td>
                 <td className="p-2">Server operations: storing account information, device information, running record backups, notifications, the freeze frames the AI creates, the project backups of signed-in users (original photos and videos and editing information), app usage records, Auto Edit results, subscription information, AI edit request records, and server access records</td>
                 <td className="p-2">Republic of Korea (Seoul region) / until account deletion or the end of the contract (AI-created freeze frames: 90 days after your last edit; project backups: 30 days after the project is deleted; app usage records: 90 days; AI edit request records: 1 day after the request; server access records: 90 days, Article 3)</td>
@@ -1010,7 +1010,15 @@ export default function PrivacyPage() {
           updating to app version 2.6.0. Because this changes how existing users&rsquo; information is handled, this revision
           takes effect 7 days after notice, on November 18, 2026.
         </p>
-        <p>Date of notice: November 11, 2026 / Effective date: November 18, 2026 (the revisions announced on November 7, 2026 take effect on November 7, 2026; the revision announced on November 6, 2026 takes effect on November 6, 2026; the revision announced on November 5, 2026 takes effect on November 5, 2026; the revision announced on November 3, 2026 takes effect on November 3, 2026; the RevenueCat revision announced on October 28, 2026 takes effect on November 4, 2026; the place search revision announced the same day takes effect on October 28, 2026; the revision announced on October 27, 2026 takes effect on November 1, 2026; the revision announced on October 26, 2026 takes effect on October 26, 2026; the revision announced on October 25, 2026 takes effect on November 1, 2026; the revision announced on October 12, 2026 takes effect on October 19, 2026; the revision announced on October 8, 2026 takes effect on October 8, 2026; the revision announced on October 5, 2026 takes effect on October 7, 2026; the revision announced on October 1, 2026 takes effect on October 8, 2026; AI template provisions first effective September 9, 2026)</p>
+        <p className="text-gray-600">
+          Revision of November 30, 2026 (change of the server operations processor): We changed the company we entrust with
+          server operations from Amazon Web Services, Inc. to Google LLC (Google Cloud) (Article 5). The servers and data
+          remain in the Republic of Korea (Seoul region), and the items, purposes, and retention periods we process do not
+          change. We also renamed where server access records are kept from the load balancer to the web server at the front
+          of the server (Article 1). We have served from the new company&rsquo;s servers since 00:21 on November 30, 2026, and
+          the way you use the service does not change, so this revision takes effect on the date of notice.
+        </p>
+        <p>Date of notice: November 30, 2026 / Effective date: November 30, 2026 (the revision announced on November 11, 2026 takes effect on November 18, 2026; the revisions announced on November 7, 2026 take effect on November 7, 2026; the revision announced on November 6, 2026 takes effect on November 6, 2026; the revision announced on November 5, 2026 takes effect on November 5, 2026; the revision announced on November 3, 2026 takes effect on November 3, 2026; the RevenueCat revision announced on October 28, 2026 takes effect on November 4, 2026; the place search revision announced the same day takes effect on October 28, 2026; the revision announced on October 27, 2026 takes effect on November 1, 2026; the revision announced on October 26, 2026 takes effect on October 26, 2026; the revision announced on October 25, 2026 takes effect on November 1, 2026; the revision announced on October 12, 2026 takes effect on October 19, 2026; the revision announced on October 8, 2026 takes effect on October 8, 2026; the revision announced on October 5, 2026 takes effect on October 7, 2026; the revision announced on October 1, 2026 takes effect on October 8, 2026; AI template provisions first effective September 9, 2026)</p>
       </Section>
     </main>
   );
